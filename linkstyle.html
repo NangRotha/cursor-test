@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ឧទាហរណ៍ Cursor ទាំងអស់ក្នុង CSS (ភាសាខ្មែរ)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Khmer&family=Moul&family=Noto+Serif+Khmer:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Khmer"', Arial, sans-serif;
+      background: linear-gradient(to bottom, #f0f4f8, #e0e8f0);
+      color: #2c3e50;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a5276;
+      margin-bottom: 40px;
+      border-bottom: 4px solid #3498db;
+      padding-bottom: 15px;
+    }
+
+    h2 {
+      color: #2980b9;
+      border-left: 6px solid #3498db;
+      padding-left: 15px;
+      margin: 50px 0 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .cursor-box {
+      height: 110px;
+      background: white;
+      border: 2px solid #bdc3c7;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.1em;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .cursor-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+      border-color: #3498db;
+    }
+
+    .label-kh {
+      margin-top: 8px;
+      font-size: 0.95em;
+      color: #7f8c8d;
+    }
+
+    /* ប្រភេទ Cursor នីមួយៗ */
+    .auto       { cursor: auto; }
+    .default    { cursor: default; }
+    .pointer    { cursor: pointer; }
+    .text       { cursor: text; }
+    .move       { cursor: move; }
+    .wait       { cursor: wait; }
+    .help       { cursor: help; }
+    .not-allowed{ cursor: not-allowed; }
+    .progress   { cursor: progress; }
+    .grab       { cursor: grab; }
+    .grabbing   { cursor: grabbing; }
+    .crosshair  { cursor: crosshair; }
+    .zoom-in    { cursor: zoom-in; }
+    .zoom-out   { cursor: zoom-out; }
+    .e-resize   { cursor: e-resize; }
+    .n-resize   { cursor: n-resize; }
+    .ne-resize  { cursor: ne-resize; }
+    .nw-resize  { cursor: nw-resize; }
+    .s-resize   { cursor: s-resize; }
+    .se-resize  { cursor: se-resize; }
+    .sw-resize  { cursor: sw-resize; }
+    .w-resize   { cursor: w-resize; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>ឧទាហរណ៍ Cursor ទាំងអស់ក្នុង CSS</h1>
+    <p style="text-align:center; font-size:1.2em; margin-bottom:40px;">
+      ដាក់ mouse លើប្រអប់នីមួយៗ ដើម្បីមើលរូបរាង cursor ផ្លាស់ប្តូរ!
+    </p>
+
+    <div class="grid">
+
+      <div class="cursor-box auto">
+        Auto
+        <div class="label-kh">ស្វ័យប្រវត្តិ (លំនាំដើម)</div>
+      </div>
+
+      <div class="cursor-box default">
+        Default
+        <div class="label-kh">លំនាំដើមធម្មតា</div>
+      </div>
+
+      <div class="cursor-box pointer">
+        Pointer
+        <div class="label-kh">ចង្អុល (សម្រាប់ link ឬ button)</div>
+      </div>
+
+      <div class="cursor-box text">
+        Text
+        <div class="label-kh">អក្សរ (សម្រាប់វាយអត្ថបទ)</div>
+      </div>
+
+      <div class="cursor-box move">
+        Move
+        <div class="label-kh">ផ្លាស់ទី (អាចអូសបាន)</div>
+      </div>
+
+      <div class="cursor-box wait">
+        Wait
+        <div class="label-kh">រង់ចាំ (កំពុងដំណើរការ)</div>
+      </div>
+
+      <div class="cursor-box help">
+        Help
+        <div class="label-kh">ជំនួយ (មានព័ត៌មានជំនួយ)</div>
+      </div>
+
+      <div class="cursor-box not-allowed">
+        Not-allowed
+        <div class="label-kh">មិនអនុញ្ញាត</div>
+      </div>
+
+      <div class="cursor-box progress">
+        Progress
+        <div class="label-kh">កំពុងដំណើរការ (មានរង្វង់បង្វិល)</div>
+      </div>
+
+      <div class="cursor-box grab">
+        Grab
+        <div class="label-kh">ចាប់ (សម្រាប់អូស)</div>
+      </div>
+
+      <div class="cursor-box grabbing">
+        Grabbing
+        <div class="label-kh">កំពុងចាប់អូស</div>
+      </div>
+
+      <div class="cursor-box crosshair">
+        Crosshair
+        <div class="label-kh">ឈើឆ្កាង (សម្រាប់គូរ ឬជ្រើសចំណុច)</div>
+      </div>
+
+      <div class="cursor-box zoom-in">
+        Zoom-in
+        <div class="label-kh">ពង្រីក (+)</div>
+      </div>
+
+      <div class="cursor-box zoom-out">
+        Zoom-out
+        <div class="label-kh">បង្រួម (-)</div>
+      </div>
+
+      <div class="cursor-box e-resize">
+        e-resize
+        <div class="label-kh">ពង្រីកផ្ដេក (ស្តាំ-ឆ្វេង)</div>
+      </div>
+
+      <div class="cursor-box w-resize">
+        w-resize
+        <div class="label-kh">ពង្រីកផ្ដេក (ឆ្វេង-ស្តាំ)</div>
+      </div>
+
+      <div class="cursor-box n-resize">
+        n-resize
+        <div class="label-kh">ពង្រីកបញ្ឈរ (លើ-ក្រោម)</div>
+      </div>
+
+      <div class="cursor-box s-resize">
+        s-resize
+        <div class="label-kh">ពង្រីកបញ្ឈរ (ក្រោម-លើ)</div>
+      </div>
+
+      <div class="cursor-box ne-resize">
+        ne-resize
+        <div class="label-kh">ពង្រីកជ្រុងខាងលើស្តាំ</div>
+      </div>
+
+      <div class="cursor-box sw-resize">
+        sw-resize
+        <div class="label-kh">ពង្រីកជ្រុងខាងក្រោមឆ្វេង</div>
+      </div>
+
+      <div class="cursor-box nw-resize">
+        nw-resize
+        <div class="label-kh">ពង្រីកជ្រុងខាងលើឆ្វេង</div>
+      </div>
+
+      <div class="cursor-box se-resize">
+        se-resize
+        <div class="label-kh">ពង្រីកជ្រុងខាងក្រោមស្តាំ</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
